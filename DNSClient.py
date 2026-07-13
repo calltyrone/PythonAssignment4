@@ -1,7 +1,7 @@
 import dns.resolver
 
 # Set the IP address of the local DNS server and a public DNS server
-local_host_ip = '192.168.1.1'
+local_host_ip = '192.168.1.219'
 real_name_server = '1.1.1.1'  # Google's public DNS server
 
 
